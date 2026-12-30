@@ -1,4 +1,4 @@
-Linux-Practical-01(N-SSCIT401P)
+Linux-Practical-01
 root@ubuntu:~$ pwd
 /root
 root@ubuntu:~$ whoami

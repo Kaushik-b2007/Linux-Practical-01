@@ -156,6 +156,3 @@ Successfully completed Practical 1 and gained practical knowledge of Linux termi
 
 ---
 
-**Submitted by:** Student of B.Tech  
-**Institute:** S. B. Jain Institute of Technology, Management & Research, Nagpur  
-**Academic Year:** 2026–27
